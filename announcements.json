@@ -2,10 +2,38 @@
   "schema": 1,
   "announcements": [
     {
+      "id": "discordrich",
+      "date": "2026-11-29",
+      "level": "news",
+      "pinned": true,
+      "mod": "lfs-rich-presence",
+      "source": "tr",
+      "auto": [
+        "en",
+        "pt",
+        "es"
+      ],
+      "title": {
+        "tr": "🏁 LFS Rich Presence — Discord durumun artık canlı!",
+        "en": "🏁 LFS Rich Presence — Your Discord status is now live!",
+        "pt": "🏁 LFS Rich Presence — Seu status no Discord agora está ativo!",
+        "es": "🏁 LFS Rich Presence — ¡Tu estado de Discord ahora está activo!"
+      },
+      "body": {
+        "tr": "Live for Speed oynarken **pist, araç, sunucu, tur ve sıralaman** Discord profilinde otomatik görünür. Mod araçlar gerçek adıyla yazar; arkadaşların **\"Sunucuya Katıl\"** butonuyla tek tıkla yanına gelir.\n\n- ⚡ FPS'e etkisi yok, LFS ile açılıp kapanır\n- 🌍 4 dil • 🔄 otomatik güncelleme • 🆓 ücretsiz",
+        "en": "While playing Live for Speed, your **track, car, server, lap, and ranking** automatically appear on your Discord profile. Mod vehicles are displayed with their real names; your friends can join you with a single click using the **\"Join Server\"** button.\n\n- ⚡ No impact on FPS; enabled and disabled with LFS\n- 🌍 4 languages • 🔄 automatic updates • 🆓 free",
+        "pt": "Ao jogar Live for Speed, **pista, carro, servidor, volta e classificação** aparecem automaticamente no seu perfil do Discord. Os carros mod aparecem com seus nomes reais; seus amigos podem se juntar a você com um único clique no botão **\"Entrar no servidor\"**.\n\n- ⚡ Não afeta o FPS, é ativado e desativado com o LFS\n- 🌍 4 idiomas • 🔄 atualização automática • 🆓 grátis",
+        "es": "Al jugar a Live for Speed, **el circuito, el vehículo, el servidor, la vuelta y la clasificación** aparecen automáticamente en tu perfil de Discord. Los vehículos mod se muestran con su nombre real; tus amigos pueden unirse a ti con un solo clic en el botón **«Unirse al servidor»**.\n\n- ⚡ No afecta a los FPS, se activa y desactiva con LFS\n- 🌍 4 idiomas • 🔄 actualización automática • 🆓 gratis"
+      },
+      "action": {
+        "type": "mod",
+        "id": "lfs-rich-presence"
+      }
+    },
+    {
       "id": "warn",
       "date": "2026-11-26",
       "level": "warning",
-      "pinned": true,
       "mod": "tutunculer-carplay",
       "source": "tr",
       "auto": [
@@ -34,7 +62,6 @@
       "id": "lfsautoshift",
       "date": "2026-11-26",
       "level": "news",
-      "pinned": true,
       "mod": "lfs-autoshift",
       "source": "tr",
       "auto": [
@@ -63,7 +90,6 @@
       "id": "tgtranslator",
       "date": "2026-11-25",
       "level": "update",
-      "pinned": true,
       "mod": "lfs-translator",
       "source": "tr",
       "auto": [
