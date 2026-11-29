@@ -245,6 +245,55 @@
           "url": "https://github.com/tutunculermods/lfsautoshift"
         }
       ]
+    },
+    {
+      "id": "lfs-rich-presence",
+      "name": "LFS Rich Presence",
+      "game": "Live for Speed",
+      "repo": "tutunculermods/lfsdiscordstatus",
+      "asset": "LFSRichPresence.exe",
+      "install": "installer",
+      "uninstallKey": "LFSRichPresence",
+      "updateArgs": "--install",
+      "dataDirs": [
+        "%APPDATA%\\LFSRichPresence"
+      ],
+      "exe": "LFSRichPresence.exe",
+      "shortcut": "LFS Rich Presence",
+      "icon": "icons/lfs-rich-presence.svg",
+      "accent": [
+        "#5865f2",
+        "#3ee5a0"
+      ],
+      "tags": [
+        "discord",
+        "status",
+        "social"
+      ],
+      "tagline": {
+        "tr": "Discord'da LFS durumun: pist, araç, sunucu ve tur bilgisi",
+        "en": "Your LFS status on Discord: track, car, server and lap info",
+        "pt": "Seu status do LFS no Discord: pista, carro, servidor e voltas",
+        "es": "Tu estado de LFS en Discord: circuito, coche, servidor y vueltas"
+      },
+      "description": {
+        "tr": "Live for Speed'de ne yaptığını Discord profilinde gösterir: pist ve araç resmi, sunucu adı, oyuncu sayısı, tur, sıralama ve en iyi tur.\n\n- **Mod araçların gerçek adı** görünür (LFS klasöründeki mod listesinden okunur)\n- Ana menü, garaj, antrenman, sıralama, yarış, izleyici, tekrar izleme ve **gezinti** sunucuları ayrı gösterilir\n- Çok oyunculuda **Sunucuya Katıl** butonu\n- Sunucu adı, araç, tur bilgisi ve süre ayrı ayrı gizlenebilir; tek tıkla \"Durumumu gizle\"\n- Oyun belleğini okumaz, FPS'e etkisi yoktur; LFS ile birlikte açılıp kapanır\n- 4 dil: Türkçe, English, Português, Español\n\nKurulum programı LFS klasörünü otomatik bulur ve uygulamayı oraya kurar.",
+        "en": "Shows what you are doing in Live for Speed on your Discord profile: track and car image, server name, player count, lap, position and best lap.\n\n- **Real names of mod cars** (read from the mod list in your LFS folder)\n- Main menu, garage, practice, qualifying, race, spectating, replays and **cruise** servers are shown separately\n- **Join Server** button in multiplayer\n- Server name, car, lap info and time can each be hidden; \"Hide my status\" with one click\n- Does not read game memory, no FPS impact; opens and closes together with LFS\n- 4 languages: Türkçe, English, Português, Español\n\nThe installer finds your LFS folder automatically and installs the app there.",
+        "pt": "Mostra no seu perfil do Discord o que você está fazendo no Live for Speed: imagem da pista e do carro, nome do servidor, número de jogadores, volta, posição e melhor volta.\n\n- **Nomes reais dos carros mod** (lidos da lista de mods na pasta do LFS)\n- Menu principal, garagem, treino, classificação, corrida, espectador, replays e servidores de **passeio** aparecem separados\n- Botão **Entrar no servidor** no multijogador\n- Nome do servidor, carro, voltas e tempo podem ser ocultados um a um; \"Ocultar meu status\" com um clique\n- Não lê a memória do jogo, sem impacto no FPS; abre e fecha junto com o LFS\n- 4 idiomas: Türkçe, English, Português, Español\n\nO instalador encontra a pasta do LFS sozinho e instala o aplicativo nela.",
+        "es": "Muestra en tu perfil de Discord lo que haces en Live for Speed: imagen del circuito y del coche, nombre del servidor, número de jugadores, vuelta, posición y mejor vuelta.\n\n- **Nombres reales de los coches mod** (leídos de la lista de mods en tu carpeta de LFS)\n- Menú principal, garaje, práctica, clasificación, carrera, espectador, repeticiones y servidores de **paseo** se muestran por separado\n- Botón **Unirse al servidor** en multijugador\n- El nombre del servidor, el coche, las vueltas y el tiempo se pueden ocultar por separado; \"Ocultar mi estado\" con un clic\n- No lee la memoria del juego, sin impacto en los FPS; se abre y se cierra junto con LFS\n- 4 idiomas: Türkçe, English, Português, Español\n\nEl instalador encuentra tu carpeta de LFS automáticamente e instala la aplicación allí."
+      },
+      "requirements": {
+        "tr": "Windows 10/11 · Live for Speed · Discord masaüstü uygulaması açık olmalı",
+        "en": "Windows 10/11 · Live for Speed · The Discord desktop app must be running",
+        "pt": "Windows 10/11 · Live for Speed · O aplicativo Discord para desktop deve estar aberto",
+        "es": "Windows 10/11 · Live for Speed · La aplicación de escritorio de Discord debe estar abierta"
+      },
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/tutunculermods/lfsdiscordstatus"
+        }
+      ]
     }
   ]
 }
