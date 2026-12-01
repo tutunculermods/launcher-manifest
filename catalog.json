@@ -294,6 +294,62 @@
           "url": "https://github.com/tutunculermods/lfsdiscordstatus"
         }
       ]
+    },
+    {
+      "id": "lfs-radyo",
+      "name": "LFS Radyo",
+      "game": "Live for Speed",
+      "repo": "tutunculermods/lfsradio",
+      "asset": "LfsRadyo-Setup-v*.exe",
+      "install": "installer",
+      "uninstallKey": "TutunculerMods.LfsRadyo",
+      "uninstallSilentArgs": "--silent",
+      "updateArgs": "--upgrade",
+      "keepRunning": true,
+      "exe": "LFS.exe",
+      "icon": "icons/lfs-radyo.svg",
+      "accent": [
+        "#ffb347",
+        "#ff7a1a"
+      ],
+      "tags": [
+        "radio",
+        "radyo",
+        "music",
+        "spotify",
+        "youtube",
+        "equalizer"
+      ],
+      "tagline": {
+        "tr": "Oyun içi radyo, Spotify / YouTube Music ve ekolayzır",
+        "en": "In-game radio, Spotify / YouTube Music and equalizer",
+        "pt": "Rádio no jogo, Spotify / YouTube Music e equalizador",
+        "es": "Radio en el juego, Spotify / YouTube Music y ecualizador"
+      },
+      "description": {
+        "tr": "Oyunda **F7**'ye basın: ekranın ortasında radyo paneli açılır. Ayrı bir program çalıştırmanız gerekmez; radyo LFS ile birlikte açılıp kapanır.\n\n- **Kategoriler:** Favoriler, Yerli (LFS dilinize göre ülke), Dünya, Pop, Rock, Rap / Hip-Hop, Elektronik, Jazz, Klasik, Haber\n- Çalan şarkı adı, canlı spektrum, yıldızla favorilere ekleme\n- **Spotify / YouTube Music:** bilgisayarda çalan müziği oyundan yönetin (kapak, ilerleme, oynat / duraklat / ileri / geri)\n- **10 bantlı ekolayzır**, hazır ayarlar ve tek tıkla sıfırlama\n- Kısayollar: `F7` panel · `Ctrl+Alt+← / →` istasyon · `Ctrl+Alt+↓` çal / durdur\n\nKurulum yalnızca LFS klasörüne `dsound.dll` ekler ve LFS açıkken de güncellenebilir.",
+        "en": "Press **F7** in game to open the radio panel. No separate program to run: the radio starts and stops with LFS.\n\n- **Categories:** Favorites, Local (country of your LFS language), World, Pop, Rock, Rap / Hip-Hop, Electronic, Jazz, Classical, News\n- Now-playing titles, live spectrum, star to favorite\n- **Spotify / YouTube Music:** control the music playing on your PC from the game (cover, progress, play / pause / next / previous)\n- **10-band equalizer**, presets and one-click reset\n- Shortcuts: `F7` panel · `Ctrl+Alt+← / →` station · `Ctrl+Alt+↓` play / stop\n\nThe installer only adds `dsound.dll` to your LFS folder and can update while LFS is running.",
+        "pt": "Pressione **F7** no jogo para abrir o painel do rádio. Não há programa separado: o rádio abre e fecha junto com o LFS.\n\n- **Categorias:** Favoritos, Local (país do idioma do LFS), Mundo, Pop, Rock, Rap / Hip-Hop, Eletrônica, Jazz, Clássica, Notícias\n- Nome da música tocando, espectro ao vivo, estrela para favoritar\n- **Spotify / YouTube Music:** controle a música do PC pelo jogo (capa, progresso, tocar / pausar / próxima / anterior)\n- **Equalizador de 10 bandas**, predefinições e redefinição com um clique\n- Atalhos: `F7` painel · `Ctrl+Alt+← / →` estação · `Ctrl+Alt+↓` tocar / parar\n\nO instalador só adiciona `dsound.dll` à pasta do LFS e pode atualizar com o LFS aberto.",
+        "es": "Pulsa **F7** en el juego para abrir el panel de radio. No hay programa aparte: la radio se abre y se cierra con LFS.\n\n- **Categorías:** Favoritos, Local (país del idioma de LFS), Mundo, Pop, Rock, Rap / Hip-Hop, Electrónica, Jazz, Clásica, Noticias\n- Título de la canción, espectro en vivo, estrella para favoritos\n- **Spotify / YouTube Music:** controla la música del PC desde el juego (portada, progreso, reproducir / pausar / siguiente / anterior)\n- **Ecualizador de 10 bandas**, preajustes y restablecer con un clic\n- Atajos: `F7` panel · `Ctrl+Alt+← / →` emisora · `Ctrl+Alt+↓` reproducir / parar\n\nEl instalador solo añade `dsound.dll` a la carpeta de LFS y puede actualizar con LFS abierto."
+      },
+      "requirements": {
+        "tr": "Windows 10/11 · Live for Speed 0.7F+ (DirectX 11) · İnternet bağlantısı",
+        "en": "Windows 10/11 · Live for Speed 0.7F+ (DirectX 11) · Internet connection",
+        "pt": "Windows 10/11 · Live for Speed 0.7F+ (DirectX 11) · Conexão com a internet",
+        "es": "Windows 10/11 · Live for Speed 0.7F+ (DirectX 11) · Conexión a internet"
+      },
+      "uninstallNote": {
+        "tr": "Kaldırırken LFS kapalı olmalı. Ayarlar ve favoriler LFS\\lfsradyo klasöründe kalır.",
+        "en": "LFS must be closed while uninstalling. Settings and favorites stay in the LFS\\lfsradyo folder.",
+        "pt": "O LFS deve estar fechado durante a desinstalação. Configurações e favoritos ficam na pasta LFS\\lfsradyo.",
+        "es": "LFS debe estar cerrado al desinstalar. Los ajustes y favoritos quedan en la carpeta LFS\\lfsradyo."
+      },
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/tutunculermods/lfsradio"
+        }
+      ]
     }
   ]
 }
