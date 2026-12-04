@@ -68,50 +68,55 @@
       ]
     },
     {
-      "id": "tg-lights",
-      "name": "TG Lights",
+      "id": "tg-cinecam",
+      "name": "TG CineCam",
       "game": "Live for Speed",
-      "repo": "tutunculermods/tglights",
-      "asset": "TG-LIGHTS-*.zip",
-      "install": "installer",
-      "setup": "TG-LIGHTS-Setup.exe",
-      "uninstallKey": "TutunculerGaraj.TGLights",
-      "uninstallSilentArgs": "/silent",
-      "uninstallSilentSince": "1.2.1",
-      "exe": "TG-LIGHTS.exe",
-      "shortcut": "TG LIGHTS",
-      "icon": "icons/tg-lights.svg",
+      "repo": "tutunculermods/cinecam",
+      "asset": "TgCineCam-v*.zip",
+      "exe": "TgCineCam.exe",
+      "dataDirs": [
+        "%APPDATA%\\TG CineCam"
+      ],
+      "shortcut": "TG CineCam",
+      "icon": "icons/tg-cinecam.svg",
       "accent": [
-        "#ff4d6d",
-        "#4d7cff"
+        "#e24bd2",
+        "#36e29e"
       ],
       "tags": [
-        "police",
-        "siren",
-        "lights"
+        "camera",
+        "cinematic",
+        "replay",
+        "video"
       ],
       "tagline": {
-        "tr": "Polis, ambulans ve itfaiye için çakar ve siren kontrolü",
-        "en": "Flasher and siren control for police, ambulance and fire",
-        "pt": "Controle de giroflex e sirene para polícia, ambulância e bombeiros",
-        "es": "Control de luces y sirena para policía, ambulancia y bomberos"
+        "tr": "Live for Speed için tek tuşla sinematik kamera",
+        "en": "One-key cinematic camera for Live for Speed",
+        "pt": "Câmera cinematográfica com um toque para o Live for Speed",
+        "es": "Cámara cinematográfica con una tecla para Live for Speed"
       },
       "description": {
-        "tr": "LFS'te polis, ambulans ve itfaiye araçları için çakar ve siren kontrolü. Yerel LFS oturumuna InSim ile kendiliğinden bağlanır.\n\n- **Page Down** çakarları açar/kapatır, **Page Up** sireni değiştirir, **End** ikisini birden kapatır\n- Sekiz çakar deseni, %60–160 hız ayarı ve önizleme\n- Araç, konfigürasyon ve profil başına çakar kanalı seçimi\n- Tuşlar istediğiniz gibi değiştirilebilir\n\nEkranda \"LFS bekleniyor\" kalırsa LFS sohbetine `/insim 29999` yazın.",
-        "en": "Flasher and siren control for police, ambulance and fire vehicles in LFS. Connects to your local LFS session over InSim automatically.\n\n- **Page Down** toggles flashers, **Page Up** cycles the siren, **End** stops both\n- Eight flasher patterns, 60–160% speed and a preview\n- Lightbar channel per vehicle, configuration and profile\n- Fully remappable keys\n\nIf it keeps saying \"waiting for LFS\", type `/insim 29999` in LFS chat.",
-        "pt": "Controle de giroflex e sirene para viaturas de polícia, ambulâncias e bombeiros no LFS. Conecta-se sozinho à sua sessão local do LFS via InSim.\n\n- **Page Down** liga/desliga o giroflex, **Page Up** troca a sirene, **End** desliga os dois\n- Oito padrões de luz, velocidade de 60–160% e pré-visualização\n- Canal do giroflex por veículo, configuração e perfil\n- Teclas totalmente configuráveis\n\nSe ficar \"aguardando o LFS\", digite `/insim 29999` no chat do LFS.",
-        "es": "Control de luces y sirena para policía, ambulancias y bomberos en LFS. Se conecta solo a tu sesión local de LFS mediante InSim.\n\n- **Page Down** enciende/apaga las luces, **Page Up** cambia la sirena, **End** apaga ambas\n- Ocho patrones de luces, velocidad del 60–160% y vista previa\n- Canal de luces por vehículo, configuración y perfil\n- Teclas totalmente configurables\n\nSi se queda \"esperando a LFS\", escribe `/insim 29999` en el chat de LFS."
+        "tr": "LFS'nin Shift+U serbest kamerasını InSim ile otomatik yöneterek yumuşak, titremesiz sinematik çekimler yapar. Araç fuarı, drift, tur — tek tuşla.\n\n- Hazır çekimler: orbit, sıra boyunca kayma, yukarıdan geçiş, yaklaşma, vinç, jant yakın plan, arkadan takip, tepeden dönme\n- Sabit kamera açıları (Ctrl+Num1-7): kamera arabası gibi aracın yanında sabit kalır\n- Kendi kamera yolun: Shift+U ile nokta ekle, yumuşak eğride oynat\n- Mekan çekimi: haritadaki yerleri LFS'nin kendi dosyalarından otomatik çeker\n- Otomatik bağlanma, canlı güncelleme, tuş atama\n- 4 dil: Türkçe, English, Português, Español\n\nİlk kullanımda LFS sohbetine `/insim 29999` yazın; uygulama kendiliğinden bağlanır.",
+        "en": "Drives LFS's Shift+U free camera over InSim to create smooth, jitter-free cinematic shots. Car meets, drift, laps — with one key.\n\n- Ready-made shots: orbit, slide along the row, flyover, push-in, crane, wheel close-up, chase, top spin\n- Fixed camera angles (Ctrl+Num1-7): locked beside the car like a camera car\n- Your own path: add points with Shift+U and play them on a smooth curve\n- Scenery shots: films map locations read automatically from LFS's own files\n- Auto-connect, live updates, key binding\n- 4 languages: Türkçe, English, Português, Español\n\nOn first use type `/insim 29999` in LFS chat; the app connects by itself.",
+        "pt": "Controla a câmera livre Shift+U do LFS via InSim para criar tomadas cinematográficas suaves e sem tremor. Encontros de carros, drift, voltas — com um toque.\n\n- Tomadas prontas: órbita, deslize pela fila, sobrevoo, aproximação, guindaste, roda em close, perseguição, giro cenital\n- Ângulos de câmera fixos (Ctrl+Num1-7): travados ao lado do carro como um carro-câmera\n- Seu próprio caminho: adicione pontos com Shift+U e reproduza numa curva suave\n- Tomadas de cenário: filma locais do mapa lidos automaticamente dos arquivos do LFS\n- Conexão automática, atualizações ao vivo, atribuição de teclas\n- 4 idiomas: Türkçe, English, Português, Español\n\nNo primeiro uso digite `/insim 29999` no chat do LFS; o app conecta sozinho.",
+        "es": "Controla la cámara libre Shift+U de LFS mediante InSim para crear tomas cinematográficas suaves y sin temblor. Quedadas, drift, vueltas — con una tecla.\n\n- Tomas listas: órbita, deslizamiento por la fila, sobrevuelo, acercamiento, grúa, rueda en primer plano, persecución, giro cenital\n- Ángulos de cámara fijos (Ctrl+Num1-7): fijados junto al coche como un coche-cámara\n- Tu propia ruta: añade puntos con Shift+U y reprodúcelos en una curva suave\n- Tomas de escenario: filma lugares del mapa leídos automáticamente de los archivos de LFS\n- Conexión automática, actualizaciones en vivo, asignación de teclas\n- 4 idiomas: Türkçe, English, Português, Español\n\nLa primera vez escribe `/insim 29999` en el chat de LFS; la app se conecta sola."
       },
       "requirements": {
-        "tr": "Windows 10/11 · LFS 0.7E veya üzeri",
-        "en": "Windows 10/11 · LFS 0.7E or newer",
-        "pt": "Windows 10/11 · LFS 0.7E ou mais recente",
-        "es": "Windows 10/11 · LFS 0.7E o superior"
+        "tr": "Windows 8.1/10/11 · Live for Speed · İlk kullanımda LFS sohbetine /insim 29999",
+        "en": "Windows 8.1/10/11 · Live for Speed · On first use type /insim 29999 in LFS chat",
+        "pt": "Windows 8.1/10/11 · Live for Speed · No primeiro uso digite /insim 29999 no chat do LFS",
+        "es": "Windows 8.1/10/11 · Live for Speed · La primera vez escribe /insim 29999 en el chat de LFS"
+      },
+      "uninstallNote": {
+        "tr": "Kaldırınca ayarlar ve öğrenilen veriler (%APPDATA%\\TG CineCam) de silinir. Uygulama içindeki \"Kaldır\" butonu da aynısını yapar.",
+        "en": "Uninstalling also removes settings and learned data (%APPDATA%\\TG CineCam). The in-app \"Uninstall\" button does the same.",
+        "pt": "A desinstalação também remove as configurações e os dados aprendidos (%APPDATA%\\TG CineCam). O botão \"Desinstalar\" no app faz o mesmo.",
+        "es": "Al desinstalar también se eliminan los ajustes y datos aprendidos (%APPDATA%\\TG CineCam). El botón \"Desinstalar\" de la app hace lo mismo."
       },
       "links": [
         {
-          "label": "Discord",
-          "url": "https://discord.gg/e5VMUzP5wK"
+          "label": "GitHub",
+          "url": "https://github.com/tutunculermods/cinecam"
         }
       ]
     },
@@ -204,98 +209,6 @@
       }
     },
     {
-      "id": "lfs-autoshift",
-      "name": "LFS AutoShift",
-      "game": "Live for Speed",
-      "repo": "tutunculermods/lfsautoshift",
-      "asset": "L*AutoShift*",
-      "exe": "LfsAutoShift.exe",
-      "shortcut": "LFS AutoShift",
-      "icon": "icons/lfs-autoshift.svg",
-      "accent": [
-        "#c77dff",
-        "#3ee5a0"
-      ],
-      "tags": [
-        "gearbox",
-        "automatic",
-        "driving"
-      ],
-      "tagline": {
-        "tr": "Live for Speed için gaza göre vites değiştiren otomatik şanzıman",
-        "en": "Throttle-aware automatic gearbox for Live for Speed",
-        "pt": "Câmbio automático que troca de marcha conforme o acelerador no Live for Speed",
-        "es": "Caja automática que cambia según el acelerador en Live for Speed"
-      },
-      "description": {
-        "tr": "LFS'e gerçek bir otomatik şanzıman ekler. LFS'in kendi \"otomatik vites\"i hep kırmızı çizgiye yakın değiştirir; AutoShift ise gaza ne kadar bastığına göre değiştirir.\n\n- **D** sakin: hafif gazda erken, gaza bastıkça geç vites; gazı kökleyince kickdown\n- **S** spor: yüksek devirde değiştirir, gazı bırakınca vitesi tutar, frende sert küçültür\n- **M** manuel, **N** boş, **R** geri\n- D/S'deyken kulakçık ya da tuşla vites değiştirirsen birkaç saniye manuele geçer, sonra otomatiğe döner\n- Her aracı kendisi öğrenir (vites noktası, oranlar, en üst vites); resmi araçlar ve modlarla çalışır\n- Mod değiştirme: sohbette `/o d`, `/o s`, `/o m`, `/o n`, `/o r`\n\nİlk kullanımda LFS sohbetine `/insim 29999` yaz ve AutoShift penceresini açık tut.",
-        "en": "Adds a real automatic gearbox to LFS. LFS's own \"Auto gears\" always shifts near the redline; AutoShift shifts according to how hard you press the throttle.\n\n- **D** relaxed: shifts early on light throttle, later the more you press; kickdown when you floor it\n- **S** sport: shifts high, holds the gear when you lift, downshifts hard under braking\n- **M** manual, **N** neutral, **R** reverse\n- In D/S your paddles or keys still work: the box goes manual for a few seconds, then back to auto\n- Learns each car by itself (shift point, ratios, top gear); works with official cars and mods\n- Change mode in chat: `/o d`, `/o s`, `/o m`, `/o n`, `/o r`\n\nOn first use type `/insim 29999` in LFS chat and keep the AutoShift window open.",
-        "pt": "Adiciona um câmbio automático de verdade ao LFS. O \"Auto gears\" do próprio LFS sempre troca perto do corte; o AutoShift troca conforme o quanto você pisa no acelerador.\n\n- **D** tranquilo: troca cedo com pouco acelerador e mais tarde quanto mais você pisa; kickdown ao pisar fundo\n- **S** esportivo: troca em giro alto, segura a marcha ao aliviar e reduz forte na frenagem\n- **M** manual, **N** neutro, **R** ré\n- Em D/S as borboletas ou teclas continuam funcionando: o câmbio fica manual por alguns segundos e depois volta ao automático\n- Aprende cada carro sozinho (ponto de troca, relações, última marcha); funciona com carros oficiais e mods\n- Troque o modo no chat: `/o d`, `/o s`, `/o m`, `/o n`, `/o r`\n\nNo primeiro uso digite `/insim 29999` no chat do LFS e deixe a janela do AutoShift aberta.",
-        "es": "Añade a LFS una caja automática de verdad. El \"Auto gears\" de LFS siempre cambia cerca del corte; AutoShift cambia según cuánto pises el acelerador.\n\n- **D** tranquilo: cambia pronto con poco acelerador y más tarde cuanto más pisas; kickdown a fondo\n- **S** deportivo: cambia alto, mantiene la marcha al soltar y reduce fuerte al frenar\n- **M** manual, **N** punto muerto, **R** marcha atrás\n- En D/S las levas o teclas siguen funcionando: la caja pasa a manual unos segundos y luego vuelve a automático\n- Aprende cada coche por sí sola (punto de cambio, relaciones, última marcha); funciona con coches oficiales y mods\n- Cambia de modo en el chat: `/o d`, `/o s`, `/o m`, `/o n`, `/o r`\n\nLa primera vez escribe `/insim 29999` en el chat de LFS y deja abierta la ventana de AutoShift."
-      },
-      "requirements": {
-        "tr": "Windows 10/11 64 bit · LFS 0.7F veya üzeri · LFS kontrollerinde: Vites = Sıralı, Otomatik vites = KAPALI, Otomatik debriyaj = AÇIK, Vites yükselt/düşür için birer klavye tuşu",
-        "en": "Windows 10/11 64-bit · LFS 0.7F or newer · In LFS controls: Gearshift = Sequential, Auto gears = OFF, Auto clutch = ON, a keyboard key for Shift up and Shift down",
-        "pt": "Windows 10/11 64 bits · LFS 0.7F ou mais recente · Nos controles do LFS: Câmbio = Sequencial, Auto gears = DESLIGADO, Embreagem automática = LIGADA, uma tecla do teclado para subir e reduzir marcha",
-        "es": "Windows 10/11 64 bits · LFS 0.7F o superior · En los controles de LFS: Cambio = Secuencial, Auto gears = DESACTIVADO, Embrague automático = ACTIVADO, una tecla del teclado para subir y bajar marcha"
-      },
-      "links": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/tutunculermods/lfsautoshift"
-        }
-      ]
-    },
-    {
-      "id": "lfs-rich-presence",
-      "name": "LFS Rich Presence",
-      "game": "Live for Speed",
-      "repo": "tutunculermods/lfsdiscordstatus",
-      "asset": "LFSRichPresence.exe",
-      "install": "installer",
-      "uninstallKey": "LFSRichPresence",
-      "updateArgs": "--install",
-      "dataDirs": [
-        "%APPDATA%\\LFSRichPresence"
-      ],
-      "exe": "LFSRichPresence.exe",
-      "shortcut": "LFS Rich Presence",
-      "icon": "icons/lfs-rich-presence.svg",
-      "accent": [
-        "#5865f2",
-        "#3ee5a0"
-      ],
-      "tags": [
-        "discord",
-        "status",
-        "social"
-      ],
-      "tagline": {
-        "tr": "Discord'da LFS durumun: pist, araç, sunucu ve tur bilgisi",
-        "en": "Your LFS status on Discord: track, car, server and lap info",
-        "pt": "Seu status do LFS no Discord: pista, carro, servidor e voltas",
-        "es": "Tu estado de LFS en Discord: circuito, coche, servidor y vueltas"
-      },
-      "description": {
-        "tr": "Live for Speed'de ne yaptığını Discord profilinde gösterir: pist ve araç resmi, sunucu adı, oyuncu sayısı, tur, sıralama ve en iyi tur.\n\n- **Mod araçların gerçek adı** görünür (LFS klasöründeki mod listesinden okunur)\n- Ana menü, garaj, antrenman, sıralama, yarış, izleyici, tekrar izleme ve **gezinti** sunucuları ayrı gösterilir\n- Çok oyunculuda **Sunucuya Katıl** butonu\n- Sunucu adı, araç, tur bilgisi ve süre ayrı ayrı gizlenebilir; tek tıkla \"Durumumu gizle\"\n- Oyun belleğini okumaz, FPS'e etkisi yoktur; LFS ile birlikte açılıp kapanır\n- 4 dil: Türkçe, English, Português, Español\n\nKurulum programı LFS klasörünü otomatik bulur ve uygulamayı oraya kurar.",
-        "en": "Shows what you are doing in Live for Speed on your Discord profile: track and car image, server name, player count, lap, position and best lap.\n\n- **Real names of mod cars** (read from the mod list in your LFS folder)\n- Main menu, garage, practice, qualifying, race, spectating, replays and **cruise** servers are shown separately\n- **Join Server** button in multiplayer\n- Server name, car, lap info and time can each be hidden; \"Hide my status\" with one click\n- Does not read game memory, no FPS impact; opens and closes together with LFS\n- 4 languages: Türkçe, English, Português, Español\n\nThe installer finds your LFS folder automatically and installs the app there.",
-        "pt": "Mostra no seu perfil do Discord o que você está fazendo no Live for Speed: imagem da pista e do carro, nome do servidor, número de jogadores, volta, posição e melhor volta.\n\n- **Nomes reais dos carros mod** (lidos da lista de mods na pasta do LFS)\n- Menu principal, garagem, treino, classificação, corrida, espectador, replays e servidores de **passeio** aparecem separados\n- Botão **Entrar no servidor** no multijogador\n- Nome do servidor, carro, voltas e tempo podem ser ocultados um a um; \"Ocultar meu status\" com um clique\n- Não lê a memória do jogo, sem impacto no FPS; abre e fecha junto com o LFS\n- 4 idiomas: Türkçe, English, Português, Español\n\nO instalador encontra a pasta do LFS sozinho e instala o aplicativo nela.",
-        "es": "Muestra en tu perfil de Discord lo que haces en Live for Speed: imagen del circuito y del coche, nombre del servidor, número de jugadores, vuelta, posición y mejor vuelta.\n\n- **Nombres reales de los coches mod** (leídos de la lista de mods en tu carpeta de LFS)\n- Menú principal, garaje, práctica, clasificación, carrera, espectador, repeticiones y servidores de **paseo** se muestran por separado\n- Botón **Unirse al servidor** en multijugador\n- El nombre del servidor, el coche, las vueltas y el tiempo se pueden ocultar por separado; \"Ocultar mi estado\" con un clic\n- No lee la memoria del juego, sin impacto en los FPS; se abre y se cierra junto con LFS\n- 4 idiomas: Türkçe, English, Português, Español\n\nEl instalador encuentra tu carpeta de LFS automáticamente e instala la aplicación allí."
-      },
-      "requirements": {
-        "tr": "Windows 10/11 · Live for Speed · Discord masaüstü uygulaması açık olmalı",
-        "en": "Windows 10/11 · Live for Speed · The Discord desktop app must be running",
-        "pt": "Windows 10/11 · Live for Speed · O aplicativo Discord para desktop deve estar aberto",
-        "es": "Windows 10/11 · Live for Speed · La aplicación de escritorio de Discord debe estar abierta"
-      },
-      "links": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/tutunculermods/lfsdiscordstatus"
-        }
-      ]
-    },
-    {
       "id": "lfs-radyo",
       "name": "LFS Radyo",
       "game": "Live for Speed",
@@ -352,55 +265,142 @@
       ]
     },
     {
-      "id": "tg-cinecam",
-      "name": "TG CineCam",
+      "id": "lfs-rich-presence",
+      "name": "LFS Rich Presence",
       "game": "Live for Speed",
-      "repo": "tutunculermods/cinecam",
-      "asset": "TgCineCam-v*.zip",
-      "exe": "TgCineCam.exe",
+      "repo": "tutunculermods/lfsdiscordstatus",
+      "asset": "LFSRichPresence.exe",
+      "install": "installer",
+      "uninstallKey": "LFSRichPresence",
+      "updateArgs": "--install",
       "dataDirs": [
-        "%APPDATA%\\TG CineCam"
+        "%APPDATA%\\LFSRichPresence"
       ],
-      "shortcut": "TG CineCam",
-      "icon": "icons/tg-cinecam.svg",
+      "exe": "LFSRichPresence.exe",
+      "shortcut": "LFS Rich Presence",
+      "icon": "icons/lfs-rich-presence.svg",
       "accent": [
-        "#e24bd2",
-        "#36e29e"
+        "#5865f2",
+        "#3ee5a0"
       ],
       "tags": [
-        "camera",
-        "cinematic",
-        "replay",
-        "video"
+        "discord",
+        "status",
+        "social"
       ],
       "tagline": {
-        "tr": "Live for Speed için tek tuşla sinematik kamera",
-        "en": "One-key cinematic camera for Live for Speed",
-        "pt": "Câmera cinematográfica com um toque para o Live for Speed",
-        "es": "Cámara cinematográfica con una tecla para Live for Speed"
+        "tr": "Discord'da LFS durumun: pist, araç, sunucu ve tur bilgisi",
+        "en": "Your LFS status on Discord: track, car, server and lap info",
+        "pt": "Seu status do LFS no Discord: pista, carro, servidor e voltas",
+        "es": "Tu estado de LFS en Discord: circuito, coche, servidor y vueltas"
       },
       "description": {
-        "tr": "LFS'nin Shift+U serbest kamerasını InSim ile otomatik yöneterek yumuşak, titremesiz sinematik çekimler yapar. Araç fuarı, drift, tur — tek tuşla.\n\n- Hazır çekimler: orbit, sıra boyunca kayma, yukarıdan geçiş, yaklaşma, vinç, jant yakın plan, arkadan takip, tepeden dönme\n- Sabit kamera açıları (Ctrl+Num1-7): kamera arabası gibi aracın yanında sabit kalır\n- Kendi kamera yolun: Shift+U ile nokta ekle, yumuşak eğride oynat\n- Mekan çekimi: haritadaki yerleri LFS'nin kendi dosyalarından otomatik çeker\n- Otomatik bağlanma, canlı güncelleme, tuş atama\n- 4 dil: Türkçe, English, Português, Español\n\nİlk kullanımda LFS sohbetine `/insim 29999` yazın; uygulama kendiliğinden bağlanır.",
-        "en": "Drives LFS's Shift+U free camera over InSim to create smooth, jitter-free cinematic shots. Car meets, drift, laps — with one key.\n\n- Ready-made shots: orbit, slide along the row, flyover, push-in, crane, wheel close-up, chase, top spin\n- Fixed camera angles (Ctrl+Num1-7): locked beside the car like a camera car\n- Your own path: add points with Shift+U and play them on a smooth curve\n- Scenery shots: films map locations read automatically from LFS's own files\n- Auto-connect, live updates, key binding\n- 4 languages: Türkçe, English, Português, Español\n\nOn first use type `/insim 29999` in LFS chat; the app connects by itself.",
-        "pt": "Controla a câmera livre Shift+U do LFS via InSim para criar tomadas cinematográficas suaves e sem tremor. Encontros de carros, drift, voltas — com um toque.\n\n- Tomadas prontas: órbita, deslize pela fila, sobrevoo, aproximação, guindaste, roda em close, perseguição, giro cenital\n- Ângulos de câmera fixos (Ctrl+Num1-7): travados ao lado do carro como um carro-câmera\n- Seu próprio caminho: adicione pontos com Shift+U e reproduza numa curva suave\n- Tomadas de cenário: filma locais do mapa lidos automaticamente dos arquivos do LFS\n- Conexão automática, atualizações ao vivo, atribuição de teclas\n- 4 idiomas: Türkçe, English, Português, Español\n\nNo primeiro uso digite `/insim 29999` no chat do LFS; o app conecta sozinho.",
-        "es": "Controla la cámara libre Shift+U de LFS mediante InSim para crear tomas cinematográficas suaves y sin temblor. Quedadas, drift, vueltas — con una tecla.\n\n- Tomas listas: órbita, deslizamiento por la fila, sobrevuelo, acercamiento, grúa, rueda en primer plano, persecución, giro cenital\n- Ángulos de cámara fijos (Ctrl+Num1-7): fijados junto al coche como un coche-cámara\n- Tu propia ruta: añade puntos con Shift+U y reprodúcelos en una curva suave\n- Tomas de escenario: filma lugares del mapa leídos automáticamente de los archivos de LFS\n- Conexión automática, actualizaciones en vivo, asignación de teclas\n- 4 idiomas: Türkçe, English, Português, Español\n\nLa primera vez escribe `/insim 29999` en el chat de LFS; la app se conecta sola."
+        "tr": "Live for Speed'de ne yaptığını Discord profilinde gösterir: pist ve araç resmi, sunucu adı, oyuncu sayısı, tur, sıralama ve en iyi tur.\n\n- **Mod araçların gerçek adı** görünür (LFS klasöründeki mod listesinden okunur)\n- Ana menü, garaj, antrenman, sıralama, yarış, izleyici, tekrar izleme ve **gezinti** sunucuları ayrı gösterilir\n- Çok oyunculuda **Sunucuya Katıl** butonu\n- Sunucu adı, araç, tur bilgisi ve süre ayrı ayrı gizlenebilir; tek tıkla \"Durumumu gizle\"\n- Oyun belleğini okumaz, FPS'e etkisi yoktur; LFS ile birlikte açılıp kapanır\n- 4 dil: Türkçe, English, Português, Español\n\nKurulum programı LFS klasörünü otomatik bulur ve uygulamayı oraya kurar.",
+        "en": "Shows what you are doing in Live for Speed on your Discord profile: track and car image, server name, player count, lap, position and best lap.\n\n- **Real names of mod cars** (read from the mod list in your LFS folder)\n- Main menu, garage, practice, qualifying, race, spectating, replays and **cruise** servers are shown separately\n- **Join Server** button in multiplayer\n- Server name, car, lap info and time can each be hidden; \"Hide my status\" with one click\n- Does not read game memory, no FPS impact; opens and closes together with LFS\n- 4 languages: Türkçe, English, Português, Español\n\nThe installer finds your LFS folder automatically and installs the app there.",
+        "pt": "Mostra no seu perfil do Discord o que você está fazendo no Live for Speed: imagem da pista e do carro, nome do servidor, número de jogadores, volta, posição e melhor volta.\n\n- **Nomes reais dos carros mod** (lidos da lista de mods na pasta do LFS)\n- Menu principal, garagem, treino, classificação, corrida, espectador, replays e servidores de **passeio** aparecem separados\n- Botão **Entrar no servidor** no multijogador\n- Nome do servidor, carro, voltas e tempo podem ser ocultados um a um; \"Ocultar meu status\" com um clique\n- Não lê a memória do jogo, sem impacto no FPS; abre e fecha junto com o LFS\n- 4 idiomas: Türkçe, English, Português, Español\n\nO instalador encontra a pasta do LFS sozinho e instala o aplicativo nela.",
+        "es": "Muestra en tu perfil de Discord lo que haces en Live for Speed: imagen del circuito y del coche, nombre del servidor, número de jugadores, vuelta, posición y mejor vuelta.\n\n- **Nombres reales de los coches mod** (leídos de la lista de mods en tu carpeta de LFS)\n- Menú principal, garaje, práctica, clasificación, carrera, espectador, repeticiones y servidores de **paseo** se muestran por separado\n- Botón **Unirse al servidor** en multijugador\n- El nombre del servidor, el coche, las vueltas y el tiempo se pueden ocultar por separado; \"Ocultar mi estado\" con un clic\n- No lee la memoria del juego, sin impacto en los FPS; se abre y se cierra junto con LFS\n- 4 idiomas: Türkçe, English, Português, Español\n\nEl instalador encuentra tu carpeta de LFS automáticamente e instala la aplicación allí."
       },
       "requirements": {
-        "tr": "Windows 8.1/10/11 · Live for Speed · İlk kullanımda LFS sohbetine /insim 29999",
-        "en": "Windows 8.1/10/11 · Live for Speed · On first use type /insim 29999 in LFS chat",
-        "pt": "Windows 8.1/10/11 · Live for Speed · No primeiro uso digite /insim 29999 no chat do LFS",
-        "es": "Windows 8.1/10/11 · Live for Speed · La primera vez escribe /insim 29999 en el chat de LFS"
-      },
-      "uninstallNote": {
-        "tr": "Kaldırınca ayarlar ve öğrenilen veriler (%APPDATA%\\TG CineCam) de silinir. Uygulama içindeki \"Kaldır\" butonu da aynısını yapar.",
-        "en": "Uninstalling also removes settings and learned data (%APPDATA%\\TG CineCam). The in-app \"Uninstall\" button does the same.",
-        "pt": "A desinstalação também remove as configurações e os dados aprendidos (%APPDATA%\\TG CineCam). O botão \"Desinstalar\" no app faz o mesmo.",
-        "es": "Al desinstalar también se eliminan los ajustes y datos aprendidos (%APPDATA%\\TG CineCam). El botón \"Desinstalar\" de la app hace lo mismo."
+        "tr": "Windows 10/11 · Live for Speed · Discord masaüstü uygulaması açık olmalı",
+        "en": "Windows 10/11 · Live for Speed · The Discord desktop app must be running",
+        "pt": "Windows 10/11 · Live for Speed · O aplicativo Discord para desktop deve estar aberto",
+        "es": "Windows 10/11 · Live for Speed · La aplicación de escritorio de Discord debe estar abierta"
       },
       "links": [
         {
           "label": "GitHub",
-          "url": "https://github.com/tutunculermods/cinecam"
+          "url": "https://github.com/tutunculermods/lfsdiscordstatus"
+        }
+      ]
+    },
+    {
+      "id": "lfs-autoshift",
+      "name": "LFS AutoShift",
+      "game": "Live for Speed",
+      "repo": "tutunculermods/lfsautoshift",
+      "asset": "L*AutoShift*",
+      "exe": "LfsAutoShift.exe",
+      "shortcut": "LFS AutoShift",
+      "icon": "icons/lfs-autoshift.svg",
+      "accent": [
+        "#c77dff",
+        "#3ee5a0"
+      ],
+      "tags": [
+        "gearbox",
+        "automatic",
+        "driving"
+      ],
+      "tagline": {
+        "tr": "Live for Speed için gaza göre vites değiştiren otomatik şanzıman",
+        "en": "Throttle-aware automatic gearbox for Live for Speed",
+        "pt": "Câmbio automático que troca de marcha conforme o acelerador no Live for Speed",
+        "es": "Caja automática que cambia según el acelerador en Live for Speed"
+      },
+      "description": {
+        "tr": "LFS'e gerçek bir otomatik şanzıman ekler. LFS'in kendi \"otomatik vites\"i hep kırmızı çizgiye yakın değiştirir; AutoShift ise gaza ne kadar bastığına göre değiştirir.\n\n- **D** sakin: hafif gazda erken, gaza bastıkça geç vites; gazı kökleyince kickdown\n- **S** spor: yüksek devirde değiştirir, gazı bırakınca vitesi tutar, frende sert küçültür\n- **M** manuel, **N** boş, **R** geri\n- D/S'deyken kulakçık ya da tuşla vites değiştirirsen birkaç saniye manuele geçer, sonra otomatiğe döner\n- Her aracı kendisi öğrenir (vites noktası, oranlar, en üst vites); resmi araçlar ve modlarla çalışır\n- Mod değiştirme: sohbette `/o d`, `/o s`, `/o m`, `/o n`, `/o r`\n\nİlk kullanımda LFS sohbetine `/insim 29999` yaz ve AutoShift penceresini açık tut.",
+        "en": "Adds a real automatic gearbox to LFS. LFS's own \"Auto gears\" always shifts near the redline; AutoShift shifts according to how hard you press the throttle.\n\n- **D** relaxed: shifts early on light throttle, later the more you press; kickdown when you floor it\n- **S** sport: shifts high, holds the gear when you lift, downshifts hard under braking\n- **M** manual, **N** neutral, **R** reverse\n- In D/S your paddles or keys still work: the box goes manual for a few seconds, then back to auto\n- Learns each car by itself (shift point, ratios, top gear); works with official cars and mods\n- Change mode in chat: `/o d`, `/o s`, `/o m`, `/o n`, `/o r`\n\nOn first use type `/insim 29999` in LFS chat and keep the AutoShift window open.",
+        "pt": "Adiciona um câmbio automático de verdade ao LFS. O \"Auto gears\" do próprio LFS sempre troca perto do corte; o AutoShift troca conforme o quanto você pisa no acelerador.\n\n- **D** tranquilo: troca cedo com pouco acelerador e mais tarde quanto mais você pisa; kickdown ao pisar fundo\n- **S** esportivo: troca em giro alto, segura a marcha ao aliviar e reduz forte na frenagem\n- **M** manual, **N** neutro, **R** ré\n- Em D/S as borboletas ou teclas continuam funcionando: o câmbio fica manual por alguns segundos e depois volta ao automático\n- Aprende cada carro sozinho (ponto de troca, relações, última marcha); funciona com carros oficiais e mods\n- Troque o modo no chat: `/o d`, `/o s`, `/o m`, `/o n`, `/o r`\n\nNo primeiro uso digite `/insim 29999` no chat do LFS e deixe a janela do AutoShift aberta.",
+        "es": "Añade a LFS una caja automática de verdad. El \"Auto gears\" de LFS siempre cambia cerca del corte; AutoShift cambia según cuánto pises el acelerador.\n\n- **D** tranquilo: cambia pronto con poco acelerador y más tarde cuanto más pisas; kickdown a fondo\n- **S** deportivo: cambia alto, mantiene la marcha al soltar y reduce fuerte al frenar\n- **M** manual, **N** punto muerto, **R** marcha atrás\n- En D/S las levas o teclas siguen funcionando: la caja pasa a manual unos segundos y luego vuelve a automático\n- Aprende cada coche por sí sola (punto de cambio, relaciones, última marcha); funciona con coches oficiales y mods\n- Cambia de modo en el chat: `/o d`, `/o s`, `/o m`, `/o n`, `/o r`\n\nLa primera vez escribe `/insim 29999` en el chat de LFS y deja abierta la ventana de AutoShift."
+      },
+      "requirements": {
+        "tr": "Windows 10/11 64 bit · LFS 0.7F veya üzeri · LFS kontrollerinde: Vites = Sıralı, Otomatik vites = KAPALI, Otomatik debriyaj = AÇIK, Vites yükselt/düşür için birer klavye tuşu",
+        "en": "Windows 10/11 64-bit · LFS 0.7F or newer · In LFS controls: Gearshift = Sequential, Auto gears = OFF, Auto clutch = ON, a keyboard key for Shift up and Shift down",
+        "pt": "Windows 10/11 64 bits · LFS 0.7F ou mais recente · Nos controles do LFS: Câmbio = Sequencial, Auto gears = DESLIGADO, Embreagem automática = LIGADA, uma tecla do teclado para subir e reduzir marcha",
+        "es": "Windows 10/11 64 bits · LFS 0.7F o superior · En los controles de LFS: Cambio = Secuencial, Auto gears = DESACTIVADO, Embrague automático = ACTIVADO, una tecla del teclado para subir y bajar marcha"
+      },
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/tutunculermods/lfsautoshift"
+        }
+      ]
+    },
+    {
+      "id": "tg-lights",
+      "name": "TG Lights",
+      "game": "Live for Speed",
+      "repo": "tutunculermods/tglights",
+      "asset": "TG-LIGHTS-*.zip",
+      "install": "installer",
+      "setup": "TG-LIGHTS-Setup.exe",
+      "uninstallKey": "TutunculerGaraj.TGLights",
+      "uninstallSilentArgs": "/silent",
+      "uninstallSilentSince": "1.2.1",
+      "exe": "TG-LIGHTS.exe",
+      "shortcut": "TG LIGHTS",
+      "icon": "icons/tg-lights.svg",
+      "accent": [
+        "#ff4d6d",
+        "#4d7cff"
+      ],
+      "tags": [
+        "police",
+        "siren",
+        "lights"
+      ],
+      "tagline": {
+        "tr": "Polis, ambulans ve itfaiye için çakar ve siren kontrolü",
+        "en": "Flasher and siren control for police, ambulance and fire",
+        "pt": "Controle de giroflex e sirene para polícia, ambulância e bombeiros",
+        "es": "Control de luces y sirena para policía, ambulancia y bomberos"
+      },
+      "description": {
+        "tr": "LFS'te polis, ambulans ve itfaiye araçları için çakar ve siren kontrolü. Yerel LFS oturumuna InSim ile kendiliğinden bağlanır.\n\n- **Page Down** çakarları açar/kapatır, **Page Up** sireni değiştirir, **End** ikisini birden kapatır\n- Sekiz çakar deseni, %60–160 hız ayarı ve önizleme\n- Araç, konfigürasyon ve profil başına çakar kanalı seçimi\n- Tuşlar istediğiniz gibi değiştirilebilir\n\nEkranda \"LFS bekleniyor\" kalırsa LFS sohbetine `/insim 29999` yazın.",
+        "en": "Flasher and siren control for police, ambulance and fire vehicles in LFS. Connects to your local LFS session over InSim automatically.\n\n- **Page Down** toggles flashers, **Page Up** cycles the siren, **End** stops both\n- Eight flasher patterns, 60–160% speed and a preview\n- Lightbar channel per vehicle, configuration and profile\n- Fully remappable keys\n\nIf it keeps saying \"waiting for LFS\", type `/insim 29999` in LFS chat.",
+        "pt": "Controle de giroflex e sirene para viaturas de polícia, ambulâncias e bombeiros no LFS. Conecta-se sozinho à sua sessão local do LFS via InSim.\n\n- **Page Down** liga/desliga o giroflex, **Page Up** troca a sirene, **End** desliga os dois\n- Oito padrões de luz, velocidade de 60–160% e pré-visualização\n- Canal do giroflex por veículo, configuração e perfil\n- Teclas totalmente configuráveis\n\nSe ficar \"aguardando o LFS\", digite `/insim 29999` no chat do LFS.",
+        "es": "Control de luces y sirena para policía, ambulancias y bomberos en LFS. Se conecta solo a tu sesión local de LFS mediante InSim.\n\n- **Page Down** enciende/apaga las luces, **Page Up** cambia la sirena, **End** apaga ambas\n- Ocho patrones de luces, velocidad del 60–160% y vista previa\n- Canal de luces por vehículo, configuración y perfil\n- Teclas totalmente configurables\n\nSi se queda \"esperando a LFS\", escribe `/insim 29999` en el chat de LFS."
+      },
+      "requirements": {
+        "tr": "Windows 10/11 · LFS 0.7E veya üzeri",
+        "en": "Windows 10/11 · LFS 0.7E or newer",
+        "pt": "Windows 10/11 · LFS 0.7E ou mais recente",
+        "es": "Windows 10/11 · LFS 0.7E o superior"
+      },
+      "links": [
+        {
+          "label": "Discord",
+          "url": "https://discord.gg/e5VMUzP5wK"
         }
       ]
     }
