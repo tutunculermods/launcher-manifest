@@ -2,6 +2,35 @@
   "schema": 1,
   "announcements": [
     {
+      "id": "cinecam",
+      "date": "2026-12-04",
+      "level": "news",
+      "pinned": true,
+      "mod": "tg-cinecam",
+      "source": "tr",
+      "auto": [
+        "en",
+        "pt",
+        "es"
+      ],
+      "title": {
+        "tr": "🎬Yeni mod: TG CineCam ",
+        "en": "🎬New mode: TG CineCam",
+        "pt": "🎬Novo modo: TG CineCam",
+        "es": "🎬Nuevo modo: TG CineCam"
+      },
+      "body": {
+        "tr": "**TG CineCam** yayında! Live for Speed için tek tuşla sinematik kamera.\n\n- Hazır çekimler (orbit, yukarıdan geçiş, yaklaşma, arkadan takip…)\n- Sabit kamera açıları — kamera arabası gibi\n- Kendi kamera yolunu çiz, yumuşak eğride oynat\n- Mekan çekimleri haritadan otomatik\n\nLauncher'dan hemen kur, `/insim 29999` yaz ve çekime başla. 🎥",
+        "en": "**TG CineCam** is live! A one-touch cinematic camera for Live for Speed.\n\n- Pre-set shots (orbit, overhead pass, approach, tracking from behind…)\n- Fixed camera angles — like a camera dolly\n- Draw your own camera path, play it on a smooth curve\n- Location shots are automatically taken from the map\n\nInstall it right away from the Launcher, type `/insim 29999`, and start recording. 🎥",
+        "pt": "**TG CineCam** está no ar! Câmera cinematográfica com um toque para o Live for Speed.\n\n- Tomadas prontas (órbita, passagem por cima, aproximação, acompanhamento por trás…)\n- Ângulos de câmera fixos — como um carrinho de câmera\n- Crie seu próprio caminho de câmera, reproduza em uma curva suave\n- Fotos do local são adicionadas automaticamente ao mapa\n\nInstale agora pelo Launcher, digite `/insim 29999` e comece a gravar. 🎥",
+        "es": "**TG CineCam** ¡ya está disponible! Cámara cinematográfica con un solo clic para Live for Speed.\n\n- Tomas preparadas (órbita, paso por encima, aproximación, seguimiento por detrás...)\n- Ángulos de cámara fijos, como en un «dóli»\n- Dibuja tu propia trayectoria de cámara, reproduce en una curva suave\n- Las imágenes del lugar se obtienen automáticamente del mapa\n\nInstálalo directamente desde el Launcher, escribe `/insim 29999` y empieza a grabar. 🎥"
+      },
+      "action": {
+        "type": "mod",
+        "id": "tg-cinecam"
+      }
+    },
+    {
       "id": "lfsradio",
       "date": "2026-12-01",
       "level": "news",
@@ -34,7 +63,6 @@
       "id": "discordrich",
       "date": "2026-11-29",
       "level": "news",
-      "pinned": true,
       "mod": "lfs-rich-presence",
       "source": "tr",
       "auto": [
@@ -113,34 +141,6 @@
       "action": {
         "type": "mod",
         "id": "lfs-translator"
-      }
-    },
-    {
-      "id": "24.11.2026 duyuru",
-      "date": "2026-11-24",
-      "level": "update",
-      "mod": "tutunculer-weather",
-      "source": "tr",
-      "auto": [
-        "en",
-        "pt",
-        "es"
-      ],
-      "title": {
-        "tr": "Fotoğraf Modu Eklendi!",
-        "en": "Photo Mode Added!",
-        "pt": "Modo Foto Adicionado!",
-        "es": "¡Se ha añadido el modo Foto!"
-      },
-      "body": {
-        "tr": "Tütüncüler Weather uygulamasında artık fotoğraf modu var. Oyun içerisinde shift + U kullanarak fotoğraf moduna geçebilir ve dilediğiniz gibi çekim yapabilirsiniz.",
-        "en": "The Tütüncüler Weather app now features a photo mode. In the game, you can switch to photo mode by pressing Shift + U and take pictures as you wish.",
-        "pt": "O aplicativo Tütüncüler Weather agora possui o modo de fotografia. Você pode alternar para o modo de fotografia usando Shift + U no jogo e tirar fotos como quiser.",
-        "es": "La aplicación Tütüncüler Weather ahora cuenta con un modo de fotografía. En el juego, puedes pasar al modo fotografía pulsando Mayús + U y hacer las fotos que quieras."
-      },
-      "action": {
-        "type": "mod",
-        "id": "tutunculer-weather"
       }
     }
   ]
