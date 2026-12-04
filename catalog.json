@@ -350,6 +350,59 @@
           "url": "https://github.com/tutunculermods/lfsradio"
         }
       ]
+    },
+    {
+      "id": "tg-cinecam",
+      "name": "TG CineCam",
+      "game": "Live for Speed",
+      "repo": "tutunculermods/cinecam",
+      "asset": "TgCineCam-v*.zip",
+      "exe": "TgCineCam.exe",
+      "dataDirs": [
+        "%APPDATA%\\TG CineCam"
+      ],
+      "shortcut": "TG CineCam",
+      "icon": "icons/tg-cinecam.svg",
+      "accent": [
+        "#e24bd2",
+        "#36e29e"
+      ],
+      "tags": [
+        "camera",
+        "cinematic",
+        "replay",
+        "video"
+      ],
+      "tagline": {
+        "tr": "Live for Speed için tek tuşla sinematik kamera",
+        "en": "One-key cinematic camera for Live for Speed",
+        "pt": "Câmera cinematográfica com um toque para o Live for Speed",
+        "es": "Cámara cinematográfica con una tecla para Live for Speed"
+      },
+      "description": {
+        "tr": "LFS'nin Shift+U serbest kamerasını InSim ile otomatik yöneterek yumuşak, titremesiz sinematik çekimler yapar. Araç fuarı, drift, tur — tek tuşla.\n\n- Hazır çekimler: orbit, sıra boyunca kayma, yukarıdan geçiş, yaklaşma, vinç, jant yakın plan, arkadan takip, tepeden dönme\n- Sabit kamera açıları (Ctrl+Num1-7): kamera arabası gibi aracın yanında sabit kalır\n- Kendi kamera yolun: Shift+U ile nokta ekle, yumuşak eğride oynat\n- Mekan çekimi: haritadaki yerleri LFS'nin kendi dosyalarından otomatik çeker\n- Otomatik bağlanma, canlı güncelleme, tuş atama\n- 4 dil: Türkçe, English, Português, Español\n\nİlk kullanımda LFS sohbetine `/insim 29999` yazın; uygulama kendiliğinden bağlanır.",
+        "en": "Drives LFS's Shift+U free camera over InSim to create smooth, jitter-free cinematic shots. Car meets, drift, laps — with one key.\n\n- Ready-made shots: orbit, slide along the row, flyover, push-in, crane, wheel close-up, chase, top spin\n- Fixed camera angles (Ctrl+Num1-7): locked beside the car like a camera car\n- Your own path: add points with Shift+U and play them on a smooth curve\n- Scenery shots: films map locations read automatically from LFS's own files\n- Auto-connect, live updates, key binding\n- 4 languages: Türkçe, English, Português, Español\n\nOn first use type `/insim 29999` in LFS chat; the app connects by itself.",
+        "pt": "Controla a câmera livre Shift+U do LFS via InSim para criar tomadas cinematográficas suaves e sem tremor. Encontros de carros, drift, voltas — com um toque.\n\n- Tomadas prontas: órbita, deslize pela fila, sobrevoo, aproximação, guindaste, roda em close, perseguição, giro cenital\n- Ângulos de câmera fixos (Ctrl+Num1-7): travados ao lado do carro como um carro-câmera\n- Seu próprio caminho: adicione pontos com Shift+U e reproduza numa curva suave\n- Tomadas de cenário: filma locais do mapa lidos automaticamente dos arquivos do LFS\n- Conexão automática, atualizações ao vivo, atribuição de teclas\n- 4 idiomas: Türkçe, English, Português, Español\n\nNo primeiro uso digite `/insim 29999` no chat do LFS; o app conecta sozinho.",
+        "es": "Controla la cámara libre Shift+U de LFS mediante InSim para crear tomas cinematográficas suaves y sin temblor. Quedadas, drift, vueltas — con una tecla.\n\n- Tomas listas: órbita, deslizamiento por la fila, sobrevuelo, acercamiento, grúa, rueda en primer plano, persecución, giro cenital\n- Ángulos de cámara fijos (Ctrl+Num1-7): fijados junto al coche como un coche-cámara\n- Tu propia ruta: añade puntos con Shift+U y reprodúcelos en una curva suave\n- Tomas de escenario: filma lugares del mapa leídos automáticamente de los archivos de LFS\n- Conexión automática, actualizaciones en vivo, asignación de teclas\n- 4 idiomas: Türkçe, English, Português, Español\n\nLa primera vez escribe `/insim 29999` en el chat de LFS; la app se conecta sola."
+      },
+      "requirements": {
+        "tr": "Windows 8.1/10/11 · Live for Speed · İlk kullanımda LFS sohbetine /insim 29999",
+        "en": "Windows 8.1/10/11 · Live for Speed · On first use type /insim 29999 in LFS chat",
+        "pt": "Windows 8.1/10/11 · Live for Speed · No primeiro uso digite /insim 29999 no chat do LFS",
+        "es": "Windows 8.1/10/11 · Live for Speed · La primera vez escribe /insim 29999 en el chat de LFS"
+      },
+      "uninstallNote": {
+        "tr": "Kaldırınca ayarlar ve öğrenilen veriler (%APPDATA%\\TG CineCam) de silinir. Uygulama içindeki \"Kaldır\" butonu da aynısını yapar.",
+        "en": "Uninstalling also removes settings and learned data (%APPDATA%\\TG CineCam). The in-app \"Uninstall\" button does the same.",
+        "pt": "A desinstalação também remove as configurações e os dados aprendidos (%APPDATA%\\TG CineCam). O botão \"Desinstalar\" no app faz o mesmo.",
+        "es": "Al desinstalar también se eliminan los ajustes y datos aprendidos (%APPDATA%\\TG CineCam). El botón \"Desinstalar\" de la app hace lo mismo."
+      },
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/tutunculermods/cinecam"
+        }
+      ]
     }
   ]
 }

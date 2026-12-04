@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#241033"/><stop offset="1" stop-color="#0d2a24"/></linearGradient>
+    <radialGradient id="m" cx=".28" cy=".4" r=".6"><stop offset="0" stop-color="#e24bd2" stop-opacity=".75"/><stop offset="1" stop-color="#e24bd2" stop-opacity="0"/></radialGradient>
+    <radialGradient id="g" cx=".75" cy=".62" r=".6"><stop offset="0" stop-color="#36e29e" stop-opacity=".75"/><stop offset="1" stop-color="#36e29e" stop-opacity="0"/></radialGradient>
+    <clipPath id="bar"><rect x="54" y="88" width="148" height="30" rx="8"/></clipPath>
+  </defs>
+  <rect x="8" y="8" width="240" height="240" rx="56" fill="url(#bg)"/>
+  <rect x="8" y="8" width="240" height="240" rx="56" fill="url(#m)"/>
+  <rect x="8" y="8" width="240" height="240" rx="56" fill="url(#g)" stroke="rgba(255,255,255,.12)" stroke-width="3"/>
+  <!-- clapperboard top bar with slanted stripes -->
+  <g clip-path="url(#bar)">
+    <rect x="54" y="88" width="148" height="30" fill="#1c1626"/>
+    <path d="M60 88 L84 88 L60 118 L36 118 Z" fill="#fff"/>
+    <path d="M108 88 L132 88 L108 118 L84 118 Z" fill="#e24bd2"/>
+    <path d="M156 88 L180 88 L156 118 L132 118 Z" fill="#fff"/>
+    <path d="M204 88 L228 88 L204 118 L180 118 Z" fill="#36e29e"/>
+  </g>
+  <!-- clapperboard body -->
+  <rect x="58" y="122" width="140" height="76" rx="12" fill="#fff" opacity=".93"/>
+  <!-- play / camera glyph -->
+  <path d="M114 142 L114 178 L150 160 Z" fill="#e24bd2"/>
+</svg>

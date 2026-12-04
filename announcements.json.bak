@@ -1,0 +1,147 @@
+{
+  "schema": 1,
+  "announcements": [
+    {
+      "id": "lfsradio",
+      "date": "2026-12-01",
+      "level": "news",
+      "pinned": true,
+      "mod": "lfs-radyo",
+      "source": "tr",
+      "auto": [
+        "en",
+        "pt",
+        "es"
+      ],
+      "title": {
+        "tr": "LFS Radyo çıktı: oyun içi radyo, Spotify ve ekolayzır",
+        "en": "LFS Radio is here: in-game radio, Spotify, and equalizer",
+        "pt": "Lançamento do LFS Radio: rádio no jogo, Spotify e equalizador",
+        "es": "Lanzamiento de LFS Radio: radio en el juego, Spotify y ecualizador"
+      },
+      "body": {
+        "tr": "Live for Speed'e oyun içi radyo geldi! Oyundayken **F7**'ye basın, radyo paneli ekranın ortasında açılsın. Ayrı bir program çalıştırmanız gerekmez; radyo LFS ile birlikte açılıp kapanır.\n\n- **Binlerce radyo:** Favoriler, Yerli, Dünya, Pop, Rock, Rap / Hip-Hop, Elektronik, Jazz, Klasik ve Haber kategorileri\n- **Çalan şarkının adı** ve canlı ses görselleştirmesi; beğendiğiniz istasyonu yıldızla favorilere ekleyin\n- **Spotify ve YouTube Music:** bilgisayarınızda çalan müziği oyundan yönetin (kapak, ilerleme, oynat / duraklat / ileri / geri)\n- **10 bantlı ekolayzır:** hazır ayarlar ve tek tıkla sıfırlama\n\n**Kısayollar:** `F7` panel · `Ctrl+Alt+← / →` istasyon · `Ctrl+Alt+↓` çal / durdur · `Ctrl+Alt+PgUp / PgDn` ses\n\nKurulum yalnızca LFS klasörünüze tek bir dosya ekler; LFS açıkken de güncellenebilir. Kütüphane'den **LFS Radyo**'yu seçip **Kur**'a basmanız yeterli.",
+        "en": "Live for Speed now has an in-game radio! Press **F7** while in the game to open the radio panel in the center of the screen. You don't need to run a separate program; the radio turns on and off along with LFS.\n\n- **Thousands of radio stations:** Favorites, Local, World, Pop, Rock, Rap / Hip-Hop, Electronic, Jazz, Classical, and News categories\n- **The name of the song playing** and live audio visualization; star your favorite station to add it to your favorites.\n- **Spotify and YouTube Music:** Control the music playing on your computer from within the game (cover art, progress, play/pause/next/previous).\n- **10-band equalizer:** presets and one-click reset\n\n**Shortcuts:** `F7` panel · `Ctrl+Alt+← / →` station · `Ctrl+Alt+↓` play / stop · `Ctrl+Alt+PgUp / PgDn` volume\n\nThe installation only adds a single file to your LFS folder; it can also be updated while LFS is open. Simply select **LFS Radio** from the Library and click **Install**.",
+        "pt": "O Live for Speed agora tem rádio no jogo! Durante o jogo, pressione **F7** para abrir o painel do rádio no centro da tela. Você não precisa executar um programa separado; o rádio é ligado e desligado junto com o LFS.\n\n- **Milhares de rádios:** Categorias de Favoritos, Locais, Mundiais, Pop, Rock, Rap/Hip-Hop, Eletrônica, Jazz, Clássica e Notícias\n- **Nome da música que está tocando** e visualização sonora em tempo real; marque a estação de sua preferência com uma estrela para adicioná-la aos favoritos\n- **Spotify e YouTube Music:** controle a música que está tocando no seu computador a partir do jogo (capa, progresso, reproduzir/pausar/avançar/voltar)\n- **Equalizador de 10 bandas:** predefinições e redefinição com um clique\n\n**Atalhos:** `F7` painel · `Ctrl+Alt+← / →` estação · `Ctrl+Alt+↓` reproduzir/parar · `Ctrl+Alt+PgUp / PgDn` volume\n\nA instalação adiciona apenas um arquivo à sua pasta do LFS; também pode ser atualizada com o LFS aberto. Basta selecionar **Rádio LFS** na Biblioteca e clicar em **Instalar**.",
+        "es": "¡Live for Speed ya tiene radio dentro del juego! Mientras juegas, pulsa **F7** para que se abra el panel de la radio en el centro de la pantalla. No es necesario ejecutar un programa independiente; la radio se enciende y se apaga junto con LFS.\n\n- **Miles de emisoras de radio:** Categorías de Favoritos, Locales, Internacionales, Pop, Rock, Rap/Hip-Hop, Electrónica, Jazz, Clásica y Noticias\n- **Nombre de la canción que suena** y visualización del sonido en tiempo real; marque con una estrella la emisora que le guste para añadirla a favoritos.\n- **Spotify y YouTube Music:** controla la música que suena en tu ordenador desde el juego (portada, progreso, reproducir/pausar/adelantar/retroceder)\n- **Ecualizador de 10 bandas:** ajustes preestablecidos y restablecimiento con un solo clic\n\n**Atajos:** `F7` panel · `Ctrl+Alt+← / →` estación · `Ctrl+Alt+↓` reproducir / detener · `Ctrl+Alt+PgUp / PgDn` volumen\n\nLa instalación solo añade un archivo a su carpeta de LFS; también se puede actualizar con LFS abierto. Solo tiene que seleccionar **Radio LFS** en la Biblioteca y pulsar **Instalar**."
+      },
+      "action": {
+        "type": "mod",
+        "id": "lfs-radyo"
+      }
+    },
+    {
+      "id": "discordrich",
+      "date": "2026-11-29",
+      "level": "news",
+      "pinned": true,
+      "mod": "lfs-rich-presence",
+      "source": "tr",
+      "auto": [
+        "en",
+        "pt",
+        "es"
+      ],
+      "title": {
+        "tr": "🏁 LFS Rich Presence — Discord durumun artık canlı!",
+        "en": "🏁 LFS Rich Presence — Your Discord status is now live!",
+        "pt": "🏁 LFS Rich Presence — Seu status no Discord agora está ativo!",
+        "es": "🏁 LFS Rich Presence — ¡Tu estado de Discord ahora está activo!"
+      },
+      "body": {
+        "tr": "Live for Speed oynarken **pist, araç, sunucu, tur ve sıralaman** Discord profilinde otomatik görünür. Mod araçlar gerçek adıyla yazar; arkadaşların **\"Sunucuya Katıl\"** butonuyla tek tıkla yanına gelir.\n\n- ⚡ FPS'e etkisi yok, LFS ile açılıp kapanır\n- 🌍 4 dil • 🔄 otomatik güncelleme • 🆓 ücretsiz",
+        "en": "While playing Live for Speed, your **track, car, server, lap, and ranking** automatically appear on your Discord profile. Mod vehicles are displayed with their real names; your friends can join you with a single click using the **\"Join Server\"** button.\n\n- ⚡ No impact on FPS; enabled and disabled with LFS\n- 🌍 4 languages • 🔄 automatic updates • 🆓 free",
+        "pt": "Ao jogar Live for Speed, **pista, carro, servidor, volta e classificação** aparecem automaticamente no seu perfil do Discord. Os carros mod aparecem com seus nomes reais; seus amigos podem se juntar a você com um único clique no botão **\"Entrar no servidor\"**.\n\n- ⚡ Não afeta o FPS, é ativado e desativado com o LFS\n- 🌍 4 idiomas • 🔄 atualização automática • 🆓 grátis",
+        "es": "Al jugar a Live for Speed, **el circuito, el vehículo, el servidor, la vuelta y la clasificación** aparecen automáticamente en tu perfil de Discord. Los vehículos mod se muestran con su nombre real; tus amigos pueden unirse a ti con un solo clic en el botón **«Unirse al servidor»**.\n\n- ⚡ No afecta a los FPS, se activa y desactiva con LFS\n- 🌍 4 idiomas • 🔄 actualización automática • 🆓 gratis"
+      },
+      "action": {
+        "type": "mod",
+        "id": "lfs-rich-presence"
+      }
+    },
+    {
+      "id": "lfsautoshift",
+      "date": "2026-11-26",
+      "level": "news",
+      "mod": "lfs-autoshift",
+      "source": "tr",
+      "auto": [
+        "en",
+        "pt",
+        "es"
+      ],
+      "title": {
+        "tr": "Yeni mod: LFS AutoShift!",
+        "en": "New mode: LFS AutoShift!",
+        "pt": "Novo modo: LFS AutoShift!",
+        "es": "Nuevo modo: ¡LFS AutoShift!"
+      },
+      "body": {
+        "tr": "LFS için gaza göre vites değiştiren otomatik şanzıman artık launcher'da. Hafif gazda erken, gaza bastıkça geç vites atar; gazı kökleyince kickdown yapar.\n\n- **D** sakin, **S** spor, **M** manuel, **N** boş, **R** geri\n- Kulakçık ve tuşlar D/S'de de çalışır\n- Her aracı kendisi öğrenir, modlu araçlarla da çalışır.\n",
+        "en": "The automatic transmission that changes gears based on throttle input for LFS is now available in the launcher. It shifts gears early at low throttle and later as you press the accelerator; it performs a kickdown when you floor the accelerator.\n\n- **D** drive, **S** sport, **M** manual, **N** neutral, **R** reverse\n- The earpiece and buttons also work in D/S\n- It learns each tool on its own and also works with modded tools.\n",
+        "pt": "O câmbio automático que muda de marcha de acordo com o acelerador para o LFS agora está disponível no launcher. Com pouca aceleração, ele troca de marcha mais cedo; à medida que você acelera, ele troca de marcha mais tarde; quando você pisa fundo no acelerador, ele faz o kickdown.\n\n- **D** Condução tranquila, **S** Esportivo, **M** Manual, **N** Neutro, **R** Ré\n- O fone de ouvido e os botões também funcionam no D/S\n- Aprende cada veículo por conta própria e também funciona com veículos modificados.\n",
+        "es": "La caja de cambios automática que cambia de marcha en función del acelerador para LFS ya está disponible en el lanzador. Cambia de marcha pronto con poco acelerador y más tarde a medida que se pisa el acelerador; hace un kickdown cuando se pisa a fondo el acelerador.\n\n- **D** tranquilo, **S** deportivo, **M** manual, **N** neutro, **R** marcha atrás\n- El auricular y los botones también funcionan en D/S\n- Aprende cada instrumento por sí mismo y también funciona con instrumentos modificados.\n"
+      },
+      "action": {
+        "type": "mod",
+        "id": "lfs-autoshift"
+      }
+    },
+    {
+      "id": "tgtranslator",
+      "date": "2026-11-25",
+      "level": "update",
+      "mod": "lfs-translator",
+      "source": "tr",
+      "auto": [
+        "en",
+        "pt",
+        "es"
+      ],
+      "title": {
+        "tr": "SESLİ SOHBET ÇEVİRİSİ GELDİ!",
+        "en": "VOICE CHAT TRANSLATION IS HERE!",
+        "pt": "CHEGOU A TRADUÇÃO DE CONVERSAS POR VOZ!",
+        "es": "¡YA ESTÁ DISPONIBLE LA TRADUCCIÓN DE CHAT DE VOZ!"
+      },
+      "body": {
+        "tr": "\"Sesli sohbeti dinle ve çevir\" kutusunu işaretleyin.\nYabancı oyuncular sesli sohbetinde konuştuğunda söyledikleri\nyazıya dökülür ve kendi dilinize çevrilip oyun ekranınızda görünür.\nKendi dilinizde konuşun, karşı tarafa onların\ndilinde, sesli olarak gider.",
+        "en": "Check the \"Listen to and translate voice chat\" box.\nWhat foreign players say when they speak in the voice chat\nis transcribed, translated into your language, and displayed on your game screen.\nSpeak in your own language, and let the other party\nIt is pronounced with a vowel sound in the language.",
+        "pt": "Marque a caixa \"Ouvir e traduzir o chat de voz\".\nO que os jogadores estrangeiros dizem quando falam no chat de voz\né transcrito, traduzido para o seu idioma e exibido na tela do jogo.\nFale no seu próprio idioma, e a outra parte\nNa língua, soa como uma vogal.",
+        "es": "Marca la casilla «Escuchar y traducir la conversación de voz».\nLo que dicen los jugadores extranjeros cuando hablan en el chat de voz\nse transcribe, se traduce a su idioma y aparece en la pantalla del juego.\nHable en su propio idioma, y hágale saber a la otra parte\nEn su idioma, se pronuncia con vocal."
+      },
+      "action": {
+        "type": "mod",
+        "id": "lfs-translator"
+      }
+    },
+    {
+      "id": "24.11.2026 duyuru",
+      "date": "2026-11-24",
+      "level": "update",
+      "mod": "tutunculer-weather",
+      "source": "tr",
+      "auto": [
+        "en",
+        "pt",
+        "es"
+      ],
+      "title": {
+        "tr": "Fotoğraf Modu Eklendi!",
+        "en": "Photo Mode Added!",
+        "pt": "Modo Foto Adicionado!",
+        "es": "¡Se ha añadido el modo Foto!"
+      },
+      "body": {
+        "tr": "Tütüncüler Weather uygulamasında artık fotoğraf modu var. Oyun içerisinde shift + U kullanarak fotoğraf moduna geçebilir ve dilediğiniz gibi çekim yapabilirsiniz.",
+        "en": "The Tütüncüler Weather app now features a photo mode. In the game, you can switch to photo mode by pressing Shift + U and take pictures as you wish.",
+        "pt": "O aplicativo Tütüncüler Weather agora possui o modo de fotografia. Você pode alternar para o modo de fotografia usando Shift + U no jogo e tirar fotos como quiser.",
+        "es": "La aplicación Tütüncüler Weather ahora cuenta con un modo de fotografía. En el juego, puedes pasar al modo fotografía pulsando Mayús + U y hacer las fotos que quieras."
+      },
+      "action": {
+        "type": "mod",
+        "id": "tutunculer-weather"
+      }
+    }
+  ]
+}
