@@ -55,10 +55,10 @@
         "es": "Windows 10/11 64 bits · Live for Speed 0.8+ · LFS debe estar cerrado durante la instalación"
       },
       "uninstallNote": {
-        "tr": "LFS klasörüne kurulan efekt dosyalarını da kaldırmak için önce uygulamayı açıp Ayarlar → \"Tamamen kaldır\"ı kullanın.",
-        "en": "To also remove the effect files installed into your LFS folder, first open the app and use Settings → \"Uninstall completely\".",
-        "pt": "Para remover também os arquivos de efeito instalados na pasta do LFS, abra o aplicativo e use Configurações → \"Desinstalar tudo\".",
-        "es": "Para quitar también los archivos de efectos instalados en la carpeta de LFS, abre la aplicación y usa Ajustes → \"Desinstalar por completo\"."
+        "tr": "LFS klasöründeki efekt dosyaları ve ayarlar da silinir. Kaldırırken LFS kapalı olmalı. Kurulu sürüm 1.2.6'dan eskiyse önce güncelleyin.",
+        "en": "The effect files in your LFS folder and the settings are removed too. LFS must be closed. If your installed version is older than 1.2.6, update it first.",
+        "pt": "Os arquivos de efeito na pasta do LFS e as configurações também são removidos. O LFS deve estar fechado. Se a versão instalada for anterior à 1.2.6, atualize primeiro.",
+        "es": "También se eliminan los archivos de efectos de la carpeta de LFS y los ajustes. LFS debe estar cerrado. Si la versión instalada es anterior a la 1.2.6, actualiza primero."
       },
       "links": [
         {
