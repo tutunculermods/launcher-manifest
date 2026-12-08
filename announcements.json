@@ -2,6 +2,35 @@
   "schema": 1,
   "announcements": [
     {
+      "id": "trafficmod",
+      "date": "2026-12-08",
+      "level": "news",
+      "pinned": true,
+      "mod": "tg-traffic",
+      "source": "tr",
+      "auto": [
+        "en",
+        "pt",
+        "es"
+      ],
+      "title": {
+        "tr": "🚗 Yeni mod: TG Traffic!",
+        "en": "🚗 New mode: TG Traffic!",
+        "pt": "🚗 Novo modo: TG Traffic!",
+        "es": "🚗 Nuevo modo: ¡TG Traffic!"
+      },
+      "body": {
+        "tr": "South City otobanı artık boş değil! TG Traffic, tek oyunculuda yolu arabalar, vanlar, kamyonlar ve otobüslerle doldurur.\n\nAynı yönde ve karşıdan akan 47'ye kadar yapay zekâ aracı\nSelektör yap, öndeki araç uygunsa yol versin\nTrafikteki araçları, sayıyı ve hızı kendin seç\n\nKütüphaneden kurun, LFS'te South City, City düzeni ile piste çıkın ve trafiği başlatın.",
+        "en": "The South City highway is no longer empty! TG Traffic fills the road with cars, vans, trucks, and buses in single-player mode.\n\nUp to 47 AI tools moving in the same direction and coming from the opposite direction\nFlash your headlights to signal the vehicle in front to let you pass if it's safe to do so.\nChoose the vehicles in traffic, their number, and speed yourself\n\nInstall from the library, enter the track in LFS with the South City, City layout, and start the traffic.",
+        "pt": "A rodovia de South City não está mais vazia! O TG Traffic enche a estrada com carros, vans, caminhões e ônibus no modo single player.\n\nFerramenta de inteligência artificial que detecta até 47 veículos trafegando na mesma direção e na direção oposta\nDê um sinal luminoso para que o veículo à frente dê passagem, se for apropriado.\nEscolha você mesmo os veículos no trânsito, o número e a velocidade deles\n\nInstale a partir da biblioteca, entre na pista no LFS com o layout South City, City e inicie o tráfego.",
+        "es": "¡La autopista de South City ya no está vacía! TG Traffic llena la carretera de coches, furgonetas, camiones y autobuses en el modo de un jugador.\n\nHasta 47 herramientas de inteligencia artificial que fluyen en la misma dirección y en sentido contrario\nHaz ráfagas para que el vehículo de delante te deje pasar si es posible.\nElige tú mismo los vehículos en circulación, su número y su velocidad\n\nInstálalo desde la biblioteca, entra en la pista en LFS con el circuito South City, City y activa el tráfico."
+      },
+      "action": {
+        "type": "mod",
+        "id": "tg-traffic"
+      }
+    },
+    {
       "id": "lfsweather2",
       "date": "2026-12-07",
       "level": "update",
