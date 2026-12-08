@@ -12,6 +12,45 @@
   },
   "mods": [
     {
+      "id": "tg-traffic",
+      "name": "TG Traffic",
+      "game": "Live for Speed",
+      "repo": "tutunculermods/lfstrafficmod",
+      "asset": "TGTraffic-v*.zip",
+      "exe": "TGTraffic.exe",
+      "dataDirs": ["%APPDATA%\\TGTraffic", "%LOCALAPPDATA%\\TGTraffic"],
+      "purgeArgs": "--purge",
+      "shortcut": "TG Traffic",
+      "icon": "icons/tg-traffic.svg",
+      "accent": ["#ff4d8d", "#8a3ffc"],
+      "tags": ["traffic", "trafik", "ai", "highway", "south city"],
+      "tagline": {
+        "tr": "South City otobanında canlı trafik",
+        "en": "Live traffic on the South City highway",
+        "pt": "Tráfego vivo na rodovia de South City",
+        "es": "Tráfico vivo en la autopista de South City"
+      },
+      "description": {
+        "tr": "Tek oyunculuda South City otobanını arabalar, vanlar, kamyonlar ve otobüslerle doldurur. Trafik sen ilerledikçe önünde devam eder.\n\n- Aynı yönde ve karşıdan akan en çok 47 yapay zekâ aracı\n- Şerit değiştirir, sinyal verir, kavşaktan dönüp karşı yöne geçer\n- **Selektör** yaparsan öndeki araç uygunsa sinyal verip çekilir\n- Yolu kapatırsan korna ve selektörle uyarır, boşluk bulursa yanından geçer\n- Çarpışan araçlar dörtlülerini yakar\n- Trafikteki araçları resimlerinden kendin seçersin\n- Sayı, hız ve sıklık ayarları, canlı yol haritası",
+        "en": "Fills the South City highway with cars, vans, trucks and buses in single player. The traffic keeps going ahead of you as you drive.\n\n- Up to 47 AI vehicles, with you and against you\n- They change lanes, indicate and turn round at the junctions to join the other side\n- **Flash your headlights** and the car ahead indicates and moves over when it can\n- Block the road and they honk, flash and drive round you if there is room\n- Vehicles that crash turn on their hazard lights\n- Pick the vehicles in traffic from their pictures\n- Number, speed and density settings, live road map",
+        "pt": "Enche a rodovia de South City com carros, vans, caminhões e ônibus no modo de um jogador. O tráfego continua à sua frente enquanto você dirige.\n\n- Até 47 veículos com IA, no seu sentido e no oposto\n- Mudam de faixa, dão seta e retornam nos cruzamentos para o outro sentido\n- **Pisque o farol** e o carro da frente dá seta e abre passagem quando pode\n- Se você bloquear a pista, eles buzinam, piscam o farol e desviam se houver espaço\n- Veículos que batem ligam o pisca-alerta\n- Escolha os veículos do tráfego pelas imagens\n- Ajustes de quantidade, velocidade e densidade, mapa ao vivo",
+        "es": "Llena la autopista de South City de coches, furgonetas, camiones y autobuses en un jugador. El tráfico sigue delante de ti mientras conduces.\n\n- Hasta 47 vehículos con IA, en tu sentido y en el contrario\n- Cambian de carril, ponen el intermitente y dan la vuelta en los cruces para pasar al otro sentido\n- **Da ráfagas de luces** y el coche de delante pone el intermitente y se aparta cuando puede\n- Si bloqueas la vía, tocan el claxon, dan ráfagas y te rodean si hay sitio\n- Los vehículos que chocan encienden las luces de emergencia\n- Elige los vehículos del tráfico por sus imágenes\n- Ajustes de cantidad, velocidad y densidad, mapa en vivo"
+      },
+      "requirements": {
+        "tr": "Windows 10/11 · Live for Speed (0.8C43 ile denendi) · South City, City düzeni · Tek oyunculu",
+        "en": "Windows 10/11 · Live for Speed (tested with 0.8C43) · South City, City layout · Single player",
+        "pt": "Windows 10/11 · Live for Speed (testado com 0.8C43) · South City, traçado City · Um jogador",
+        "es": "Windows 10/11 · Live for Speed (probado con 0.8C43) · South City, trazado City · Un jugador"
+      },
+      "uninstallNote": {
+        "tr": "Ayarlar ve LFS açılış dosyasına eklenen satır da silinir. Kendi satırlarına dokunulmaz.",
+        "en": "Settings and the line added to the LFS startup file are removed too. Your own lines are not touched.",
+        "pt": "As configurações e a linha adicionada ao arquivo de inicialização do LFS também são removidas. Suas próprias linhas não são alteradas.",
+        "es": "También se eliminan los ajustes y la línea añadida al archivo de inicio de LFS. Tus propias líneas no se tocan."
+      },
+      "links": [{ "label": "GitHub", "url": "https://github.com/tutunculermods/lfstrafficmod" }]
+    },
+    {
       "id": "tutunculer-weather",
       "name": "Tütüncüler Weather",
       "game": "Live for Speed",
@@ -403,45 +442,6 @@
           "url": "https://discord.gg/e5VMUzP5wK"
         }
       ]
-    },
-    {
-      "id": "tg-traffic",
-      "name": "TG Traffic",
-      "game": "Live for Speed",
-      "repo": "tutunculermods/lfstrafficmod",
-      "asset": "TGTraffic-v*.zip",
-      "exe": "TGTraffic.exe",
-      "dataDirs": ["%APPDATA%\\TGTraffic", "%LOCALAPPDATA%\\TGTraffic"],
-      "purgeArgs": "--purge",
-      "shortcut": "TG Traffic",
-      "icon": "icons/tg-traffic.svg",
-      "accent": ["#ff4d8d", "#8a3ffc"],
-      "tags": ["traffic", "trafik", "ai", "highway", "south city"],
-      "tagline": {
-        "tr": "South City otobanında canlı trafik",
-        "en": "Live traffic on the South City highway",
-        "pt": "Tráfego vivo na rodovia de South City",
-        "es": "Tráfico vivo en la autopista de South City"
-      },
-      "description": {
-        "tr": "Tek oyunculuda South City otobanını arabalar, vanlar, kamyonlar ve otobüslerle doldurur. Trafik sen ilerledikçe önünde devam eder.\n\n- Aynı yönde ve karşıdan akan en çok 47 yapay zekâ aracı\n- Şerit değiştirir, sinyal verir, kavşaktan dönüp karşı yöne geçer\n- **Selektör** yaparsan öndeki araç uygunsa sinyal verip çekilir\n- Yolu kapatırsan korna ve selektörle uyarır, boşluk bulursa yanından geçer\n- Çarpışan araçlar dörtlülerini yakar\n- Trafikteki araçları resimlerinden kendin seçersin\n- Sayı, hız ve sıklık ayarları, canlı yol haritası",
-        "en": "Fills the South City highway with cars, vans, trucks and buses in single player. The traffic keeps going ahead of you as you drive.\n\n- Up to 47 AI vehicles, with you and against you\n- They change lanes, indicate and turn round at the junctions to join the other side\n- **Flash your headlights** and the car ahead indicates and moves over when it can\n- Block the road and they honk, flash and drive round you if there is room\n- Vehicles that crash turn on their hazard lights\n- Pick the vehicles in traffic from their pictures\n- Number, speed and density settings, live road map",
-        "pt": "Enche a rodovia de South City com carros, vans, caminhões e ônibus no modo de um jogador. O tráfego continua à sua frente enquanto você dirige.\n\n- Até 47 veículos com IA, no seu sentido e no oposto\n- Mudam de faixa, dão seta e retornam nos cruzamentos para o outro sentido\n- **Pisque o farol** e o carro da frente dá seta e abre passagem quando pode\n- Se você bloquear a pista, eles buzinam, piscam o farol e desviam se houver espaço\n- Veículos que batem ligam o pisca-alerta\n- Escolha os veículos do tráfego pelas imagens\n- Ajustes de quantidade, velocidade e densidade, mapa ao vivo",
-        "es": "Llena la autopista de South City de coches, furgonetas, camiones y autobuses en un jugador. El tráfico sigue delante de ti mientras conduces.\n\n- Hasta 47 vehículos con IA, en tu sentido y en el contrario\n- Cambian de carril, ponen el intermitente y dan la vuelta en los cruces para pasar al otro sentido\n- **Da ráfagas de luces** y el coche de delante pone el intermitente y se aparta cuando puede\n- Si bloqueas la vía, tocan el claxon, dan ráfagas y te rodean si hay sitio\n- Los vehículos que chocan encienden las luces de emergencia\n- Elige los vehículos del tráfico por sus imágenes\n- Ajustes de cantidad, velocidad y densidad, mapa en vivo"
-      },
-      "requirements": {
-        "tr": "Windows 10/11 · Live for Speed (0.8C43 ile denendi) · South City, City düzeni · Tek oyunculu",
-        "en": "Windows 10/11 · Live for Speed (tested with 0.8C43) · South City, City layout · Single player",
-        "pt": "Windows 10/11 · Live for Speed (testado com 0.8C43) · South City, traçado City · Um jogador",
-        "es": "Windows 10/11 · Live for Speed (probado con 0.8C43) · South City, trazado City · Un jugador"
-      },
-      "uninstallNote": {
-        "tr": "Ayarlar ve LFS açılış dosyasına eklenen satır da silinir. Kendi satırlarına dokunulmaz.",
-        "en": "Settings and the line added to the LFS startup file are removed too. Your own lines are not touched.",
-        "pt": "As configurações e a linha adicionada ao arquivo de inicialização do LFS também são removidas. Suas próprias linhas não são alteradas.",
-        "es": "También se eliminan los ajustes y la línea añadida al archivo de inicio de LFS. Tus propias líneas no se tocan."
-      },
-      "links": [{ "label": "GitHub", "url": "https://github.com/tutunculermods/lfstrafficmod" }]
     }
   ]
 }
